@@ -25,8 +25,8 @@
 
 # 📫 Let's Connect!
 - LinkedIn: [S.Sreevya Rao] - **https://www.linkedin.com/in/s-sreevya-rao-79b8b9323/**
-- Portfolio:**[https://sreevyarao.github.io/Portfolio-website_FS_01/]**
-- Email: **[sreevyarao@gmail.com]**
+- Portfolio:**https://sreevyarao.github.io/Portfolio-website**
+- Email: **sreevyarao@gmail.com**
 
 
 ⭐️ *“The best way to predict the future is to create it.”*
