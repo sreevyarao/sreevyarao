@@ -32,6 +32,9 @@ I enjoy turning ideas into practical projects, exploring new technologies, and l
 - 🔗 **Connectopia – Mini CRM**  
   A web-based mini CRM application for managing leads and contacts.
 
+- 🏗️ **R.M.D.T Consultancy – Engineering QC & Infrastructure Auditing Platform**
+  A responsive business website developed to establish an online presence for a consultancy service.
+
 - 🌐 **Portfolio Website**  
   My personal website showcasing my projects, skills, and development journey.
 
@@ -48,11 +51,11 @@ I enjoy turning ideas into practical projects, exploring new technologies, and l
 - Exploring AI/ML, Generative AI, and Agentic AI.
 - Developing practical AI-powered projects and improving deployment skills.
 
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sreevyarao&show_icons=true&theme=default&hide_border=true)
+![GitHub Stats](./profile/stats.svg)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sreevyarao&layout=compact&theme=default&hide_border=true)
+![Top Languages](./profile/top-langs.svg)
 
 ## 📫 Let's Connect!
 
